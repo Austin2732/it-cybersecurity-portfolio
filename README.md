@@ -1,2 +1,3 @@
-# it-cybersecurity-portfolio
-Hands on IT and cybersecurity projects covering security audits, networking labs, and troubleshooting.
+## Projects
+
+- [Botium Toys Internal Security Audit](./botium-toys-security-audit/) — A simulated audit covering access control, payment data protection, and disaster recovery.
